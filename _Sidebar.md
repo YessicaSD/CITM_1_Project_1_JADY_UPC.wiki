@@ -2,9 +2,9 @@
 
 * [Home](https://github.com/YessicaSD/Project_1_JADY_UPC/wiki)
 
-* [General analysis](https://github.com/YessicaSD/Project_1_JADY_UPC/wiki/General-analysis)
-
 * [Design](https://github.com/YessicaSD/Project_1_JADY_UPC/wiki/Design)
+
+* [General analysis](https://github.com/YessicaSD/Project_1_JADY_UPC/wiki/General-analysis)
 
 * [UI](https://github.com/YessicaSD/Project_1_JADY_UPC/wiki/UI)
 
